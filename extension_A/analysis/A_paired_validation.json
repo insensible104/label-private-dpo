@@ -1,0 +1,49 @@
+{
+  "scope": "Descriptive fixed-model validation intervals; gamma selected after viewing validation; not adjusted for selection or multiplicity and excluding RR/training variability.",
+  "paired_A_gamma_0.2": {
+    "clean_dpo": {
+      "difference_percentage_points": -5.800000000000001,
+      "conditional_example_bootstrap_95_pct": [
+        -10.6,
+        -1.0
+      ],
+      "n_pairs": 500,
+      "repetitions": 2000,
+      "seed": 20261110,
+      "scope": "Example resampling for this fixed trained model pair; excludes RR and training randomness."
+    },
+    "eps_1_rr_42_lambda_0": {
+      "difference_percentage_points": 5.2,
+      "conditional_example_bootstrap_95_pct": [
+        0.2,
+        10.2
+      ],
+      "n_pairs": 500,
+      "repetitions": 2000,
+      "seed": 20261110,
+      "scope": "Example resampling for this fixed trained model pair; excludes RR and training randomness."
+    },
+    "eps_1_rr_42_lambda_1": {
+      "difference_percentage_points": 5.6000000000000005,
+      "conditional_example_bootstrap_95_pct": [
+        -0.004999999999999716,
+        11.4
+      ],
+      "n_pairs": 500,
+      "repetitions": 2000,
+      "seed": 20261110,
+      "scope": "Example resampling for this fixed trained model pair; excludes RR and training randomness."
+    },
+    "A_control_rr_dpo_gamma_0.2": {
+      "difference_percentage_points": 8.6,
+      "conditional_example_bootstrap_95_pct": [
+        4.0,
+        13.204999999999972
+      ],
+      "n_pairs": 500,
+      "repetitions": 2000,
+      "seed": 20261110,
+      "scope": "Example resampling for this fixed trained model pair; excludes RR and training randomness."
+    }
+  }
+}

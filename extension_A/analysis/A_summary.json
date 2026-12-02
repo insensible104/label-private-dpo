@@ -1,0 +1,82 @@
+{
+  "scope": "One epsilon/RR/training seed; validation only. No A test evaluation or stable superiority claim.",
+  "rows": [
+    {
+      "name": "clean_dpo",
+      "validation_accuracy_percent": 69.39999999999999,
+      "mean_margin": 1.6493110408056528,
+      "mean_absolute_margin": 3.0360059293899684,
+      "n_generation": 100,
+      "mean_generated_tokens": 84.39,
+      "cap_percent": 7.000000000000001,
+      "mean_whitespace_percent": 17.85100527752774,
+      "mean_repeated_word_fourgram_fraction": 0.018947724390147854
+    },
+    {
+      "name": "eps_1_rr_42_lambda_0",
+      "validation_accuracy_percent": 58.4,
+      "mean_margin": 0.5195256589017808,
+      "mean_absolute_margin": 2.3392085551805795,
+      "n_generation": 100,
+      "mean_generated_tokens": 94.73,
+      "cap_percent": 12.0,
+      "mean_whitespace_percent": 17.771235909694806,
+      "mean_repeated_word_fourgram_fraction": 0.007294273510688973
+    },
+    {
+      "name": "eps_1_rr_42_lambda_1",
+      "validation_accuracy_percent": 57.99999999999999,
+      "mean_margin": 20.79180920022726,
+      "mean_absolute_margin": 96.10636953371763,
+      "n_generation": 100,
+      "mean_generated_tokens": 219.91,
+      "cap_percent": 82.0,
+      "mean_whitespace_percent": 30.281798317106183,
+      "mean_repeated_word_fourgram_fraction": 0.791542771626915
+    },
+    {
+      "name": "A_gamma_0.05",
+      "validation_accuracy_percent": 58.199999999999996,
+      "mean_margin": 0.929604458973743,
+      "mean_absolute_margin": 3.158006643266417,
+      "n_generation": 100,
+      "mean_generated_tokens": 99.25,
+      "cap_percent": 11.0,
+      "mean_whitespace_percent": 18.48881195245411,
+      "mean_repeated_word_fourgram_fraction": 0.010687131440345297
+    },
+    {
+      "name": "A_gamma_0.2",
+      "validation_accuracy_percent": 63.6,
+      "mean_margin": 0.2815374399162829,
+      "mean_absolute_margin": 0.7374476511068642,
+      "n_generation": 100,
+      "mean_generated_tokens": 113.04,
+      "cap_percent": 11.0,
+      "mean_whitespace_percent": 17.13993401550994,
+      "mean_repeated_word_fourgram_fraction": 0.0064887547322085406
+    },
+    {
+      "name": "A_gamma_0.8",
+      "validation_accuracy_percent": 53.2,
+      "mean_margin": 0.04218122062634211,
+      "mean_absolute_margin": 0.37553804235428107,
+      "n_generation": 100,
+      "mean_generated_tokens": 138.77,
+      "cap_percent": 17.0,
+      "mean_whitespace_percent": 16.80513561667897,
+      "mean_repeated_word_fourgram_fraction": 0.00891692636825746
+    },
+    {
+      "name": "A_control_rr_dpo_gamma_0.2",
+      "validation_accuracy_percent": 55.00000000000001,
+      "mean_margin": 0.05824999469425529,
+      "mean_absolute_margin": 0.3717455225903541,
+      "n_generation": 100,
+      "mean_generated_tokens": 144.5,
+      "cap_percent": 15.0,
+      "mean_whitespace_percent": 16.74929854770283,
+      "mean_repeated_word_fourgram_fraction": 0.007880516838080982
+    }
+  ]
+}

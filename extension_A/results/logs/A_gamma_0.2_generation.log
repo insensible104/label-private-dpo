@@ -1,0 +1,112 @@
+/data1/qli736/miniconda3/envs/aiia5033/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/data1/qli736/miniconda3/envs/aiia5033/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/data1/qli736/miniconda3/envs/aiia5033/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/cann-8.5.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/data1/qli736/miniconda3/envs/aiia5033/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/cann-8.5.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+`torch_dtype` is deprecated! Use `dtype` instead!
+/data1/qli736/AIAA5033/innovation_study_v1/scripts/generate_innovation.py:23: UserWarning: Cannot create tensor with interal format while allow_internel_format=False, tensor will be created with base format. (Triggered internally at build/CMakeFiles/torch_npu.dir/compiler_depend.ts:338.)
+  z=model.generate(input_ids=x,attention_mask=torch.ones_like(x),max_new_tokens=256,do_sample=False,pad_token_id=tok.pad_token_id,eos_token_id=tok.eos_token_id,use_cache=True)
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Generated 1/100
+Generated 2/100
+Generated 3/100
+Generated 4/100
+Generated 5/100
+Generated 6/100
+Generated 7/100
+Generated 8/100
+Generated 9/100
+Generated 10/100
+Generated 11/100
+Generated 12/100
+Generated 13/100
+Generated 14/100
+Generated 15/100
+Generated 16/100
+Generated 17/100
+Generated 18/100
+Generated 19/100
+Generated 20/100
+Generated 21/100
+Generated 22/100
+Generated 23/100
+Generated 24/100
+Generated 25/100
+Generated 26/100
+Generated 27/100
+Generated 28/100
+Generated 29/100
+Generated 30/100
+Generated 31/100
+Generated 32/100
+Generated 33/100
+Generated 34/100
+Generated 35/100
+Generated 36/100
+Generated 37/100
+Generated 38/100
+Generated 39/100
+Generated 40/100
+Generated 41/100
+Generated 42/100
+Generated 43/100
+Generated 44/100
+Generated 45/100
+Generated 46/100
+Generated 47/100
+Generated 48/100
+Generated 49/100
+Generated 50/100
+Generated 51/100
+Generated 52/100
+Generated 53/100
+Generated 54/100
+Generated 55/100
+Generated 56/100
+Generated 57/100
+Generated 58/100
+Generated 59/100
+Generated 60/100
+Generated 61/100
+Generated 62/100
+Generated 63/100
+Generated 64/100
+Generated 65/100
+Generated 66/100
+Generated 67/100
+Generated 68/100
+Generated 69/100
+Generated 70/100
+Generated 71/100
+Generated 72/100
+Generated 73/100
+Generated 74/100
+Generated 75/100
+Generated 76/100
+Generated 77/100
+Generated 78/100
+Generated 79/100
+Generated 80/100
+Generated 81/100
+Generated 82/100
+Generated 83/100
+Generated 84/100
+Generated 85/100
+Generated 86/100
+Generated 87/100
+Generated 88/100
+Generated 89/100
+Generated 90/100
+Generated 91/100
+Generated 92/100
+Generated 93/100
+Generated 94/100
+Generated 95/100
+Generated 96/100
+Generated 97/100
+Generated 98/100
+Generated 99/100
+Generated 100/100

@@ -1,0 +1,13 @@
+{
+  "train_runtime": 3256.6305,
+  "train_samples_per_second": 4.606,
+  "train_steps_per_second": 1.151,
+  "total_flos": 9.098557900952371e+16,
+  "train_loss": 0.7884478801091512,
+  "epoch": 3.0,
+  "elapsed_seconds": 3257.4213466234505,
+  "pipeline_seconds_including_load": 3276.5065023750067,
+  "device": "npu",
+  "peak_allocated_bytes": 22897157632,
+  "peak_reserved_bytes": 53311700992
+}

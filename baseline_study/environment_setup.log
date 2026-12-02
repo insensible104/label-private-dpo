@@ -1,0 +1,36 @@
+Collecting transformers==4.57.6
+  Downloading transformers-4.57.6-py3-none-any.whl (12.0 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.0/12.0 MB 9.3 MB/s eta 0:00:00
+Collecting peft==0.18.1
+  Downloading peft-0.18.1-py3-none-any.whl (556 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 557.0/557.0 kB 20.3 MB/s eta 0:00:00
+Collecting tokenizers==0.22.2
+  Downloading tokenizers-0.22.2-cp39-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl (3.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.3/3.3 MB 15.1 MB/s eta 0:00:00
+Collecting huggingface-hub==0.36.2
+  Downloading huggingface_hub-0.36.2-py3-none-any.whl (566 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 566.4/566.4 kB 20.5 MB/s eta 0:00:00
+Collecting pytest==8.4.2
+  Downloading pytest-8.4.2-py3-none-any.whl (365 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 365.8/365.8 kB 22.2 MB/s eta 0:00:00
+Installing collected packages: transformers, tokenizers, pytest, peft, huggingface-hub
+  Attempting uninstall: transformers
+    Found existing installation: transformers 5.20.2
+    Not uninstalling transformers at /data1/qli736/miniconda3/envs/aiia5033/lib/python3.10/site-packages, outside environment /data1/qli736/AIAA5033/senior_experiments/.venv
+    Can't uninstall 'transformers'. No files were found to uninstall.
+  Attempting uninstall: tokenizers
+    Found existing installation: tokenizers 0.23.3
+    Not uninstalling tokenizers at /data1/qli736/miniconda3/envs/aiia5033/lib/python3.10/site-packages, outside environment /data1/qli736/AIAA5033/senior_experiments/.venv
+    Can't uninstall 'tokenizers'. No files were found to uninstall.
+  Attempting uninstall: peft
+    Found existing installation: peft 0.21.2
+    Not uninstalling peft at /data1/qli736/miniconda3/envs/aiia5033/lib/python3.10/site-packages, outside environment /data1/qli736/AIAA5033/senior_experiments/.venv
+    Can't uninstall 'peft'. No files were found to uninstall.
+  Attempting uninstall: huggingface-hub
+    Found existing installation: huggingface_hub 1.33.0
+    Not uninstalling huggingface-hub at /data1/qli736/miniconda3/envs/aiia5033/lib/python3.10/site-packages, outside environment /data1/qli736/AIAA5033/senior_experiments/.venv
+    Can't uninstall 'huggingface_hub'. No files were found to uninstall.
+Successfully installed huggingface-hub-0.36.2 peft-0.18.1 pytest-8.4.2 tokenizers-0.22.2 transformers-4.57.6
+
+[notice] A new release of pip is available: 23.0.1 -> 26.3
+[notice] To update, run: /data1/qli736/AIAA5033/senior_experiments/.venv/bin/python -m pip install --upgrade pip

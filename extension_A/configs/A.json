@@ -1,0 +1,30 @@
+{
+  "phase": "A_completed_validation_pilot",
+  "epsilon": 1,
+  "rr_seed": 42,
+  "training_seed": 20261030,
+  "jobs": [
+    {
+      "branch": "A",
+      "name": "A_gamma_0.05",
+      "gamma": 0.05
+    },
+    {
+      "branch": "A",
+      "name": "A_gamma_0.2",
+      "gamma": 0.2
+    },
+    {
+      "branch": "A",
+      "name": "A_gamma_0.8",
+      "gamma": 0.8
+    },
+    {
+      "branch": "A",
+      "name": "A_control_rr_dpo_gamma_0.2",
+      "gamma": 0.2,
+      "group": "rr_dpo"
+    }
+  ],
+  "test_evaluation": "Not scheduled for parameter screening. Later test comparisons remain exploratory because the test set was used before."
+}

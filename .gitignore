@@ -1,0 +1,27 @@
+# Model weights, caches, and raw Hugging Face dumps
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+baseline_study/data/raw/
+baseline_study/models/
+
+# Duplicate tokenizer blobs from checkpoints
+tokenizer.json
+vocab.json
+merges.txt
+tokenizer_config.json
+added_tokens.json
+special_tokens_map.json
+chat_template.jinja
+
+# Python & OS artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+~$*.pptx
+*.egg-info/
